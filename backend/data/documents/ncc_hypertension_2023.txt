@@ -1,0 +1,23 @@
+Hypertension Management in Adults — Practice Guideline
+National Cardiology Council, 2023
+
+Overview
+This guideline addresses the diagnosis and stepwise management of primary hypertension in non-pregnant adults. It reflects consensus review of randomized trial evidence available through late 2022.
+
+Diagnostic Thresholds
+A diagnosis of hypertension should be confirmed using the average of at least two properly measured seated blood pressure readings, on two or more office visits. Home or ambulatory monitoring is preferred for confirmation where available, as it reduces the impact of white-coat elevation.
+
+Target Blood Pressure
+For most adults under 65 without significant comorbidity, the recommended treatment target is a systolic blood pressure below 130 mmHg. For adults over 65, a target below 140 mmHg is recommended to reduce the risk of orthostatic complications, unless the patient is otherwise healthy and tolerates a lower target well.
+
+First-Line Pharmacologic Therapy
+Thiazide-type diuretics, long-acting calcium channel blockers, and ACE inhibitors or angiotensin receptor blockers are all considered appropriate first-line options. Beta-blockers are not recommended as first-line monotherapy for uncomplicated hypertension, based on comparative trial data showing modestly inferior stroke prevention relative to the other first-line classes. Beta-blockers remain appropriate when a compelling indication is present, such as prior myocardial infarction, heart failure with reduced ejection fraction, or symptomatic angina.
+
+Combination Therapy
+When blood pressure remains above target on a single agent at an adequate dose, adding a second agent from a different first-line class is preferred over increasing the first agent to its maximum dose, as combination therapy at moderate doses is generally better tolerated and achieves target more consistently.
+
+Lifestyle Interventions
+All patients, regardless of pharmacologic therapy, should be counseled on sodium reduction (target under 2,300 mg per day, ideally closer to 1,500 mg per day for those with elevated cardiovascular risk), regular aerobic activity of at least 150 minutes per week, weight management, and limiting alcohol intake.
+
+Follow-Up
+Patients newly started on antihypertensive therapy should be reassessed within 4 weeks to evaluate response and tolerability, with dose titration as needed. Once at target, follow-up every 3 to 6 months is reasonable for stable patients.

@@ -1,0 +1,20 @@
+Consensus Statement on Blood Pressure Control
+International Primary Care Federation, 2017
+
+Scope
+This consensus statement provides pragmatic guidance for primary care clinicians managing adults with elevated blood pressure, drawing on trial evidence available through 2016.
+
+Target Blood Pressure
+A treatment target of systolic blood pressure below 140 mmHg is recommended for the general adult population. Lower targets may be considered on an individualized basis but are not recommended as a universal goal, as more intensive lowering was associated with a higher rate of treatment-related adverse events in several of the trials reviewed by this panel.
+
+First-Line Pharmacologic Therapy
+Diuretics remain a reasonable first choice for most patients. Beta-blockers are recommended as a first-line option, particularly in younger patients and those with a resting heart rate above average, given their long track record of use and favorable cost profile. Calcium channel blockers and ACE inhibitors are also acceptable initial choices depending on patient factors.
+
+Titration
+Clinicians should increase the dose of the initial agent to its maximum tolerated level before adding a second drug, in order to simplify the medication regimen for patients who may have difficulty with adherence to multiple pills.
+
+Non-Pharmacologic Measures
+Dietary sodium restriction and weight loss are encouraged where feasible, though the panel notes that evidence for strict sodium targets in the general hypertensive population is less consistent than commonly assumed.
+
+Monitoring
+Blood pressure should be rechecked at each subsequent visit, with visit frequency left to clinical judgment based on baseline severity and comorbidity burden.

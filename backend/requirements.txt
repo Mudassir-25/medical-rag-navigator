@@ -1,0 +1,20 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.19
+pydantic==2.10.3
+
+# Vector store (runs embedded/local, no external server needed)
+chromadb==0.5.23
+
+# Embeddings — fastembed uses ONNX runtime instead of PyTorch, which keeps
+# the install small (~150MB vs 2GB+) and fast on both Mac and Windows.
+fastembed==0.4.2
+
+# Document parsing
+pypdf==5.1.0
+
+# Config / utils
+python-dotenv==1.0.1
+requests==2.32.3
+numpy==1.26.4

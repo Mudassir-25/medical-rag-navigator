@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Healthcare Knowledge Navigator</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">HKN</div>
+        <div>
+          <div class="brand-title">Knowledge Navigator</div>
+          <div class="brand-subtitle">Evidence-grounded clinical answers</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Indexed sources</div>
+        <div id="doc-list" class="doc-list">
+          <div class="empty-hint">Loading…</div>
+        </div>
+        <button id="ingest-dir-btn" class="btn btn-secondary btn-block">
+          Index files in data/documents
+        </button>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-heading">Upload documents</div>
+        <label class="upload-drop" id="upload-drop">
+          <input type="file" id="file-input" multiple accept=".pdf,.txt,.md" hidden />
+          <span>Drop PDF / TXT / MD, or click to choose</span>
+        </label>
+      </div>
+
+      <div class="sidebar-section status-block">
+        <div class="sidebar-heading">System status</div>
+        <div id="status-panel" class="status-panel">
+          <div class="status-row"><span>LLM mode</span><span id="status-llm">—</span></div>
+          <div class="status-row"><span>Embedding model</span><span id="status-embed">—</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <div class="disclaimer">
+        Educational / decision-support demo only. Not a substitute for clinical
+        judgment, institutional protocols, or the primary source guidelines.
+        Sample documents included are illustrative, not authoritative.
+      </div>
+
+      <div class="query-bar">
+        <textarea
+          id="question-input"
+          placeholder="Ask a clinical question, e.g. “What is the first-line pharmacologic therapy for hypertension?”"
+          rows="2"
+        ></textarea>
+        <button id="ask-btn" class="btn btn-primary">Ask</button>
+      </div>
+
+      <div id="results" class="results">
+        <div class="placeholder">
+          <p>Answers will appear here, with an Evidence Strength Score, per-sentence citation verification, and any cross-guideline conflicts.</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

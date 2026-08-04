@@ -1,0 +1,17 @@
+Type 2 Diabetes: First-Line and Second-Line Pharmacotherapy
+Metabolic Health Alliance, 2024
+
+Initial Therapy
+Metformin remains the preferred initial pharmacologic agent for most adults with newly diagnosed type 2 diabetes, started alongside lifestyle counseling on diet and physical activity. It should be titrated gradually to reduce gastrointestinal side effects, typically starting at 500 mg once or twice daily with meals.
+
+Patients with Established Cardiovascular or Kidney Disease
+For patients with established atherosclerotic cardiovascular disease, heart failure, or chronic kidney disease, a GLP-1 receptor agonist or SGLT2 inhibitor is recommended in addition to or in place of metformin, independent of baseline glycemic control, because these classes have demonstrated reduction in cardiovascular and renal events in dedicated outcome trials.
+
+Second-Line Selection Without Cardiovascular or Renal Disease
+When additional glucose lowering is needed and compelling cardiovascular or renal indications are absent, the choice among GLP-1 receptor agonists, SGLT2 inhibitors, DPP-4 inhibitors, and sulfonylureas should be individualized based on weight considerations, hypoglycemia risk, cost, and patient preference.
+
+Glycemic Targets
+A general target of hemoglobin A1c below 7 percent is reasonable for most non-pregnant adults. Less stringent targets, such as below 8 percent, may be appropriate for patients with limited life expectancy, extensive comorbidity, or a history of severe hypoglycemia.
+
+Monitoring
+Hemoglobin A1c should be checked every 3 months until stable at target, then every 6 months thereafter. Renal function and potassium should be monitored periodically in patients on SGLT2 inhibitors or ACE inhibitors/ARBs.

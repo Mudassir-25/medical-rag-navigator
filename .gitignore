@@ -1,0 +1,24 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.Python
+*.egg-info/
+
+# Env
+.env
+
+# Vector store (regenerate via scripts/ingest.py)
+backend/data/chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+backend/.venv/
